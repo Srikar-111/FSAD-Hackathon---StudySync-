@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-prime: #f3efe6; /* Elegant warm beige/oatmeal */
+  --color-second: #fdfcfb; /* Soft cream/white for cards */
+  --color-accent: #d94e3e; /* Warm burnt orange / terracotta accent */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  --font-sans: 'Outfit', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-prime text-slate-800 font-sans antialiased;
+  }
+}
